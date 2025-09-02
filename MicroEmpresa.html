@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Coffee & Pancakes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="Estilo.css">
+</head>
+<body>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container-narrow nav-inner">
+      <a class="brand" href="#"><img src="poli.jpg" alt="Logo" /> <span>Coffee & Pancakes</span></a>
+      <button id="hamburger" class="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+    </div>
+  </header>
+
+  <!-- Drawer -->
+  <div id="backdrop" class="backdrop"></div>
+  <nav id="drawer" class="drawer">
+    <h4>Navegación</h4>
+    <a href="#about">Sobre nosotros</a>
+    <a href="#menu">Menú</a>
+    <a href="#services">Servicios</a>
+    <a href="#contact">Contacto</a>
+    <a href="#share">Compartir</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="content">
+      <h1>Coffee & Pancakes</h1>
+      <p>Deliciosa granita de café y panqueques caseros</p>
+      <span class="tagline">“Para corazones dulces y paladares frescos”</span>
+    </div>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section id="about">
+    <div class="container-narrow">
+      <div class="section-title"><h2>Sobre nosotros</h2></div>
+      <div class="row">
+        <div class="col-md-8">
+          <div class="card">
+            <p class="lema">“Para corazones dulces y paladares frescos”</p>
+            <p><strong>Misión:</strong> Ofrecer deliciosos pancakes y granitas de café hechos con dedicación y amor, a través de pedidos por encargo, brindando un sabor casero y especial que haga felices a nuestros clientes en cada desayuno o antojo.</p>
+            <p><strong>Visión:</strong> Ser una microempresa reconocida en nuestras comunidades por la calidad y creatividad de nuestros productos, creciendo poco a poco y manteniendo siempre el toque personal y casero que nos distingue.</p>
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <img src="poli.jpg" alt="Logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menú -->
+  <section id="menu">
+    <div class="container-narrow">
+      <div class="section-title"><h2>Nuestro menú</h2></div>
+      <div class="row menu-grid">
+        <div class="col-md-6 mb-4">
+          <div class="item">
+            <img src="sisa.jpeg" alt="Granita de café">
+            <h4>Granita de Café</h4>
+            <p>Refrescante y deliciosa.</p>
+            <span class="price">60 LPS.</span>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="item">
+            <img src="poqui.jpeg" alt="Panqueques">
+            <h4>Panqueques</h4>
+            <p>Suaves y esponjosos.</p>
+            <span class="price">40 LPS.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="services">
+    <div class="container-narrow">
+      <div class="section-title"><h2>Nuestros servicios</h2></div>
+      <div class="row">
+        <div class="col-md-4 mb-4"><div class="svc"><div class="icon"><i class="fa fa-coffee"></i></div><h5>Calidad</h5><p>Ingredientes exlusivamente frescos y de buena calidad.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="svc"><div class="icon"><i class="fa fa-smile"></i></div><h5>Buen servicio</h5><p>Le atendemos con la mayor suavidad.</p></div></div>
+        <div class="col-md-4 mb-4"><div class="svc"><div class="icon"><i class="fa fa-truck"></i></div><h5>Entrega</h5><p>Envíos hasta la puerta de su casa.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contact">
+    <div class="container-narrow">
+      <div class="section-title"><h2>Contáctanos</h2></div>
+      <div class="row">
+        <div class="col-lg-6 mb-4"><div class="card"><p><i class="fa fa-map-marker-alt"></i> Bo. Suyapa</p><p><i class="fa fa-phone-alt"></i> 9319-7155</p><p><i class="fa fa-envelope"></i> coffeeypancakes@gmail.com</p></div></div>
+        <div class="col-lg-6 mb-4"><div class="card text-center"><p>Síguenos:</p><div class="social-buttons">
+          <a href="https://www.facebook.com/share/1BCwHfKRMJ/?mibextid=wwXIfr" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+          <a href="https://www.tiktok.com/@.coffepancakes?_t=ZM-8xtkN8JGSH8&_r=1" target="_blank" class="tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+          <a href="https://youtube.com/@coffeeypancakes?si=L4U0QVpxpxrsyqFb" target="_blank" class="youtube"><i class="fab fa-youtube"></i> YouTube</a>
+          <a href="https://www.instagram.com/coffee_pancakes_/profilecard/?igsh=dG1oMDJocDB2dGIy" target="_blank" class="instagram"><i class="fab fa-instagram"></i> Instagram</a>
+        </div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compartir -->
+  <section id="share">
+    <div class="container-narrow">
+      <div class="section-title"><h2>Compartir esta página</h2></div>
+      <div class="text-center">
+        <button id="copyLinkBtn" class="btn btn-lg btn-share">
+          <i class="fa fa-link"></i> Copiar enlace
+        </button>
+        <p id="copyMsg" class="copy-msg">¡Enlace copiado al portapapeles!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container-narrow">
+      <small>&copy; 2025 Coffee & Pancakes. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="App.js"></script>
+</body>
+</html>
